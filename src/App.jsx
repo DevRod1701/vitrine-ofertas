@@ -111,7 +111,9 @@ function App() {
         </p>
 
         <a
-          href="LINK_DO_SEU_GRUPO_WHATSAPP_AQUI"
+
+          href="https://chat.whatsapp.com/ISQgKeA9yrz9E3angXK4o4"
+
           className="btn-whatsapp"
         >
           <FontAwesomeIcon icon={faWhatsapp} className="icon-zap" />
